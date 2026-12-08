@@ -2,9 +2,9 @@
 
 Coral's own window in the Dusk theme, with roomier terminal padding and a 13 pt font.
 
-![Dusk Desk in Coral Terminal](preview.png)
+![Coral Terminal on Dusk Desk](preview.png)
 
-A layout for [Coral Terminal](https://usecoral.app). The picture is drawn by Coral from these files, with sample agents.
+A layout for [Coral Terminal](https://usecoral.app). A real screenshot of Coral Terminal on Dusk Desk, with Coral's sample projects.
 
 ## Install
 
